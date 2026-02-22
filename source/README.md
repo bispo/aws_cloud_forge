@@ -39,3 +39,10 @@ quasar build
 
 ### Customize the configuration
 See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+
+## Chat com protocolo de componentes
+A página inicial agora demonstra um chat com renderização dinâmica baseada em JSON.
+
+- Protocolo TypeScript: `src/types/chat-protocol.ts`
+- Renderizador de componentes: `src/components/ChatComponentRenderer.vue`
+- Skill para o agente usar o protocolo: `../docs/skills/agent-chat-components/SKILL.md`
